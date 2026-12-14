@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Конвертер систем счисления</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="converter-page">
+        <a class="back-link" href="../index.html#projects">← Портфолио</a>
+        <section class="converter" aria-labelledby="converterTitle">
+            <h1 id="converterTitle">Конвертер систем счисления</h1>
+            <label for="decimalInput">Десятичное число</label>
+            <input id="decimalInput" type="number" step="1" min="0" placeholder="Например, 42">
+            <button id="convertButton" type="button">Перевести</button>
+            <p id="errorMessage" class="error" role="alert"></p>
+            <dl class="results">
+                <div><dt>Двоичная система</dt><dd id="binaryResult">—</dd></div>
+                <div><dt>Шестнадцатеричная система</dt><dd id="hexResult">—</dd></div>
+            </dl>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

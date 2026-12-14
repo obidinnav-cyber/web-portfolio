@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерактивная страница</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="workspace">
+        <header class="topbar">
+            <a class="back-link" href="../../index.html#projects" aria-label="Вернуться к портфолио">← Портфолио</a>
+            <div class="controls">
+                <button id="languageBtn" class="control-btn" type="button">EN</button>
+                <button id="themeBtn" class="control-btn icon-btn" type="button" aria-label="Сменить тему">☀</button>
+            </div>
+        </header>
+
+        <section class="settings-panel" aria-labelledby="pageTitle">
+            <div class="heading-row">
+                <div>
+                    <p class="eyebrow" id="eyebrow">Личная настройка</p>
+                    <h1 id="pageTitle">Настройки страницы</h1>
+                </div>
+                <span id="status" class="status" aria-live="polite"><span class="status-dot"></span><span id="statusText">Сохранено</span></span>
+            </div>
+
+            <div class="profile-preview">
+                <div class="avatar" aria-hidden="true">ON</div>
+                <div>
+                    <span id="previewGreeting">Привет!</span>
+                    <strong id="previewName">Гость</strong>
+                </div>
+            </div>
+
+            <div class="setting-list">
+                <div class="setting-row">
+                    <div>
+                        <strong id="themeLabel">Тёмная тема</strong>
+                        <p id="themeDescription">Использовать тёмную цветовую схему</p>
+                    </div>
+                    <label class="switch">
+                        <input id="themeToggle" type="checkbox">
+                        <span class="slider" aria-hidden="true"></span>
+                    </label>
+                </div>
+
+                <div class="setting-row">
+                    <div>
+                        <strong id="compactLabel">Компактный вид</strong>
+                        <p id="compactDescription">Уменьшить отступы интерфейса</p>
+                    </div>
+                    <label class="switch">
+                        <input id="compactToggle" type="checkbox">
+                        <span class="slider" aria-hidden="true"></span>
+                    </label>
+                </div>
+
+                <div class="setting-row">
+                    <div>
+                        <strong id="nameLabel">Имя пользователя</strong>
+                        <p id="nameDescription">Отображается в приветствии</p>
+                    </div>
+                </div>
+
+                <label class="name-field">
+                    <span class="sr-only" id="nameFieldLabel">Имя пользователя</span>
+                    <input id="nameInput" type="text" maxlength="30" placeholder="Введите имя">
+                </label>
+
+            </div>
+
+            <button id="resetBtn" class="reset-btn" type="button">Сбросить настройки</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git и GitHub Pages</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="guide-page">
+        <a class="back-link" href="../../index.html#projects">← Портфолио</a>
+
+        <section class="guide" aria-labelledby="guideTitle">
+            <header class="guide-header">
+                <div>
+                    <p class="eyebrow">Учебный проект</p>
+                    <h1 id="guideTitle">Git и GitHub Pages</h1>
+                </div>
+                <span class="status">Static site</span>
+            </header>
+
+            <p class="intro">
+                Размещение исходного кода и публикация статического сайта в интернете.
+            </p>
+
+            <div class="steps">
+                <article class="step">
+                    <span class="step-number">01</span>
+                    <div>
+                        <h2>Создать репозиторий</h2>
+                        <p>Создайте публичный репозиторий на GitHub для файлов проекта.</p>
+                    </div>
+                </article>
+
+                <article class="step">
+                    <span class="step-number">02</span>
+                    <div>
+                        <h2>Загрузить файлы</h2>
+                        <p>Инициализируйте Git, сделайте commit и отправьте код командой <code>git push</code>.</p>
+                    </div>
+                </article>
+
+                <article class="step">
+                    <span class="step-number">03</span>
+                    <div>
+                        <h2>Включить Pages</h2>
+                        <p>В настройках репозитория откройте Pages и выберите ветку <code>main</code>.</p>
+                    </div>
+                </article>
+
+                <article class="step">
+                    <span class="step-number">04</span>
+                    <div>
+                        <h2>Опубликовать сайт</h2>
+                        <p>GitHub создаст адрес вида <code>username.github.io/repository</code>.</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="commands">
+                <div class="command-header">
+                    <span>Terminal</span>
+                    <button id="copyCommands" type="button">Копировать</button>
+                </div>
+                <pre><code>git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin &lt;URL репозитория&gt;
+git push -u origin main</code></pre>
+            </div>
+
+            <div class="actions">
+                <a class="action primary" href="https://github.com/new" target="_blank" rel="noopener noreferrer">Создать репозиторий</a>
+                <a class="action" href="https://pages.github.com" target="_blank" rel="noopener noreferrer">Документация Pages</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

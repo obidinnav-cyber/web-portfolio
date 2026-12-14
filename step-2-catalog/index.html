@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог товаров</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="shop-page">
+        <header class="shop-header">
+            <a class="back-link" href="../index.html#projects">← Портфолио</a>
+            <h1>Каталог товаров</h1>
+            <button id="cartButton" class="cart-button" type="button" aria-label="Корзина">
+                Корзина <span id="cartCount">0</span>
+            </button>
+        </header>
+
+        <section class="catalog-controls" aria-label="Поиск и фильтры">
+            <label class="search-box">
+                <span class="sr-only">Поиск товаров</span>
+                <input id="searchInput" type="search" placeholder="Поиск товаров...">
+            </label>
+
+            <div id="categoryFilters" class="category-filters">
+                <button class="filter active" type="button" data-category="all">Все</button>
+                <button class="filter" type="button" data-category="audio">Аудио</button>
+                <button class="filter" type="button" data-category="computer">Компьютеры</button>
+                <button class="filter" type="button" data-category="accessories">Аксессуары</button>
+            </div>
+        </section>
+
+        <section class="catalog" aria-live="polite">
+            <div id="productGrid" class="product-grid"></div>
+        </section>
+    </main>
+
+    <div id="cartOverlay" class="cart-overlay" hidden>
+        <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+            <header class="cart-header">
+                <div>
+                    <p class="cart-eyebrow">Ваш выбор</p>
+                    <h2 id="cartTitle">Корзина</h2>
+                </div>
+                <button id="closeCart" class="close-cart" type="button" aria-label="Закрыть корзину">×</button>
+            </header>
+            <div id="cartItems" class="cart-items"></div>
+            <footer class="cart-footer">
+                <div class="cart-total">
+                    <span>Итого</span>
+                    <strong id="cartTotal">0 сомони</strong>
+                </div>
+                <button id="checkoutButton" class="checkout-button" type="button">Оформить заказ</button>
+            </footer>
+        </aside>
+    </div>
+
+    <template id="productTemplate">
+        <article class="product-card">
+            <div class="product-image">
+                <img class="product-photo" src="" alt="">
+                <span class="product-badge">Новинка</span>
+            </div>
+            <div class="product-info">
+                <span class="product-category"></span>
+                <h2 class="product-name"></h2>
+                <div class="product-bottom">
+                    <strong class="product-price"></strong>
+                    <button class="add-button" type="button">В корзину</button>
+                </div>
+            </div>
+        </article>
+    </template>
+
+    <script src="script.js"></script>
+</body>
+</html>

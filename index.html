@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учебное портфолио — Навруз Обидинов</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo" aria-label="На начало">&lt;ON /&gt;</a>
+            <nav class="nav" aria-label="Основное меню">
+                <a href="#about">Обо мне</a>
+                <a href="#projects">Проекты</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+            <div class="controls">
+                <button id="lang-btn" class="btn-control" type="button">Рус</button>
+                <button id="theme-btn" class="btn-control" type="button" aria-label="Сменить тему">🌙</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="about" class="hero">
+            <div class="hero-text">
+                <h1>
+                    <span>Привет, я</span>
+                    <span class="accent">Обидинов Навруз Далерович</span>
+                </h1>
+                <p>
+                    Студент первого курса Таджикского государственного университета права,
+                    бизнеса и политики в городе Худжанд. Изучаю HTML5, CSS3 и JavaScript
+                    и собираю учебные проекты в одном портфолио.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-primary">Посмотреть проекты</a>
+                    <a href="#contact" class="btn-outline">Контакты</a>
+                </div>
+            </div>
+            <div class="code-card" aria-label="Пример кода">
+                <div class="code-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <pre><code><span class="keyword">const</span> portfolio = {
+  <span class="key">name:</span> <span class="string">"Навруз Обидинов"</span>,
+  <span class="key">specialty:</span> <span class="string">"IT-технологии"</span>,
+  <span class="key">skills:</span> [<span class="string">"HTML5"</span>, <span class="string">"CSS3"</span>, <span class="string">"JavaScript"</span>, <span class="string">"Git"</span>]
+};</code></pre>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <h2 class="section-title">Учебные проекты — 6 этапов</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>1. Информационная страница</h3>
+                    <p>Портфолио-визитка с семантической разметкой, адаптивными стилями и переключением темы.</p>
+                    <div class="tags"><span>HTML5</span><span>CSS3</span></div>
+                    <a class="project-link" href="#about">Открыть этап</a>
+                </article>
+                <article class="project-card">
+                    <h3>2. Адаптивный каталог</h3>
+                    <p>Сетка карточек товаров на CSS Grid, поиск, фильтры и адаптация под мобильные экраны.</p>
+                    <div class="tags"><span>CSS Grid</span><span>@media</span></div>
+                    <a class="project-link" href="step-2-catalog/index.html">Открыть проект</a>
+                </article>
+                <article class="project-card">
+                    <h3>3. Калькулятор</h3>
+                    <p>Базовый калькулятор с основными арифметическими операциями и клавиатурным вводом.</p>
+                    <div class="tags"><span>JavaScript</span><span>DOM</span></div>
+                    <a class="project-link" href="step-3-calculator/index.html">Открыть проект</a>
+                </article>
+                <article class="project-card">
+                    <h3>4. Конвертер систем счисления</h3>
+                    <p>Перевод целого числа из десятичной системы в двоичную и шестнадцатеричную.</p>
+                    <div class="tags"><span>JavaScript</span><span>toString()</span></div>
+                    <a class="project-link" href="step-4-converter/index.html">Открыть проект</a>
+                </article>
+                <article class="project-card">
+                    <h3>5. Список задач To-Do</h3>
+                    <p>Добавление, выполнение, удаление и фильтрация задач с сохранением в LocalStorage.</p>
+                    <div class="tags"><span>DOM</span><span>LocalStorage</span></div>
+                    <a class="project-link" href="step-5-todo/index.html">Открыть проект</a>
+                </article>
+                <article class="project-card">
+                    <h3>6. IT-викторина</h3>
+                    <p>Викторина на JavaScript с массивом объектов, подсчётом баллов и выводом результата.</p>
+                    <div class="tags"><span>Массивы</span><span>Объекты</span></div>
+                    <a class="project-link" href="step-6-quiz/index.html">Открыть проект</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer">
+        <div class="container">
+            <h3>Контакты</h3>
+            <div class="contact-links">
+                <p>
+                    Телефон:
+                    <a href="tel:+992200037646">+992 200-03-76-46</a>
+                </p>
+                <p>
+                    GitHub: 
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer">github.com</a>
+                </p>
+            </div>
+            <p class="copyright">© 2026 Обидинов Навруз Далерович</p>
+        </div>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
