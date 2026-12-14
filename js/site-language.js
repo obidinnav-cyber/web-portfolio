@@ -5,6 +5,9 @@ document.addEventListener('DOMContentLoaded', () => {
             position: fixed;
             top: 16px;
             right: 16px;
+            width: auto;
+            height: 36px;
+            margin: 0;
             z-index: 1000;
             min-height: 36px;
             padding: 0 12px;
