@@ -6,13 +6,13 @@
     <title>IT-викторина</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-title-key="quizTitle">
     <main class="quiz-page">
-        <a class="back-link" href="../index.html#projects">← Портфолио</a>
+        <a class="back-link" href="../index.html#projects" data-i18n="portfolioBack">← Портфолио</a>
         <section class="quiz" aria-labelledby="quizTitle">
             <header>
-                <p class="eyebrow">Проверка знаний</p>
-                <h1 id="quizTitle">IT-викторина</h1>
+                <p class="eyebrow" data-i18n="quizEyebrow">Проверка знаний</p>
+                <h1 id="quizTitle" data-i18n="quizTitle">IT-викторина</h1>
                 <p id="progress">Вопрос 1 из 5</p>
             </header>
             <div id="question" class="question"></div>
@@ -21,6 +21,7 @@
             <div id="result" class="result" hidden></div>
         </section>
     </main>
+    <script src="../js/site-language.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

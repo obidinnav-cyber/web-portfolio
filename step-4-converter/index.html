@@ -6,21 +6,22 @@
     <title>Конвертер систем счисления</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-title-key="converterTitle">
     <main class="converter-page">
-        <a class="back-link" href="../index.html#projects">← Портфолио</a>
+        <a class="back-link" href="../index.html#projects" data-i18n="portfolioBack">← Портфолио</a>
         <section class="converter" aria-labelledby="converterTitle">
-            <h1 id="converterTitle">Конвертер систем счисления</h1>
-            <label for="decimalInput">Десятичное число</label>
+            <h1 id="converterTitle" data-i18n="converterTitle">Конвертер систем счисления</h1>
+            <label for="decimalInput" data-i18n="decimalLabel">Десятичное число</label>
             <input id="decimalInput" type="number" step="1" min="0" placeholder="Например, 42">
-            <button id="convertButton" type="button">Перевести</button>
+            <button id="convertButton" type="button" data-i18n="convert">Перевести</button>
             <p id="errorMessage" class="error" role="alert"></p>
             <dl class="results">
-                <div><dt>Двоичная система</dt><dd id="binaryResult">—</dd></div>
-                <div><dt>Шестнадцатеричная система</dt><dd id="hexResult">—</dd></div>
+                <div><dt data-i18n="binaryResult">Двоичная система</dt><dd id="binaryResult">—</dd></div>
+                <div><dt data-i18n="hexResult">Шестнадцатеричная система</dt><dd id="hexResult">—</dd></div>
             </dl>
         </section>
     </main>
+    <script src="../js/site-language.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

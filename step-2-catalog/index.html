@@ -6,20 +6,20 @@
     <title>Каталог товаров</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-title-key="catalogTitle">
     <main class="shop-page">
         <header class="shop-header">
-            <a class="back-link" href="../index.html#projects">← Портфолио</a>
-            <h1>Каталог товаров</h1>
+            <a class="back-link" href="../index.html#projects" data-i18n="portfolioBack">← Портфолио</a>
+            <h1 data-i18n="catalogTitle">Каталог товаров</h1>
             <button id="cartButton" class="cart-button" type="button" aria-label="Корзина">
-                Корзина <span id="cartCount">0</span>
+                <span data-i18n="cart">Корзина</span> <span id="cartCount">0</span>
             </button>
         </header>
 
         <section class="catalog-controls" aria-label="Поиск и фильтры">
             <label class="search-box">
                 <span class="sr-only">Поиск товаров</span>
-                <input id="searchInput" type="search" placeholder="Поиск товаров...">
+                <input id="searchInput" type="search" placeholder="Поиск товаров..." data-i18n-placeholder="search">
             </label>
 
             <div id="categoryFilters" class="category-filters">
@@ -72,6 +72,7 @@
         </article>
     </template>
 
+    <script src="../js/site-language.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

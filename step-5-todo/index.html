@@ -6,40 +6,41 @@
     <title>Список задач</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-title-key="todoTitle">
     <main class="todo-page">
-        <a class="back-link" href="../index.html#projects">← Портфолио</a>
+        <a class="back-link" href="../index.html#projects" data-i18n="portfolioBack">← Портфолио</a>
 
         <section class="todo-app" aria-labelledby="todoTitle">
             <header class="todo-header">
                 <div>
-                    <p class="eyebrow">Мои дела</p>
-                    <h1 id="todoTitle">Список задач</h1>
+                    <p class="eyebrow" data-i18n="todoEyebrow">Мои дела</p>
+                    <h1 id="todoTitle" data-i18n="todoTitle">Список задач</h1>
                 </div>
                 <span id="taskCount" class="task-count">0 задач</span>
             </header>
 
             <form id="todoForm" class="todo-form" autocomplete="off">
                 <label class="sr-only" for="todoInput">Новая задача</label>
-                <input id="todoInput" type="text" maxlength="120" placeholder="Добавить новую задачу..." required>
+                <input id="todoInput" type="text" maxlength="120" placeholder="Добавить новую задачу..." data-i18n-placeholder="todoPlaceholder" required>
                 <button type="submit" aria-label="Добавить задачу">+</button>
             </form>
 
             <div class="filters" aria-label="Фильтр задач">
-                <button class="filter active" type="button" data-filter="all">Все</button>
-                <button class="filter" type="button" data-filter="active">Активные</button>
-                <button class="filter" type="button" data-filter="completed">Выполненные</button>
+                <button class="filter active" type="button" data-filter="all" data-i18n="all">Все</button>
+                <button class="filter" type="button" data-filter="active" data-i18n="active">Активные</button>
+                <button class="filter" type="button" data-filter="completed" data-i18n="completed">Выполненные</button>
             </div>
 
             <ul id="todoList" class="todo-list" aria-live="polite"></ul>
 
             <footer class="todo-footer">
                 <span id="remainingCount">0 осталось</span>
-                <button id="clearCompleted" class="clear-button" type="button">Очистить выполненные</button>
+                <button id="clearCompleted" class="clear-button" type="button" data-i18n="clearCompleted">Очистить выполненные</button>
             </footer>
         </section>
     </main>
 
+    <script src="../js/site-language.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
